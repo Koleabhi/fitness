@@ -1,4 +1,4 @@
-name: Build APK
+name: fitness-apk
 on: [push, workflow_dispatch]
 jobs:
   build:
